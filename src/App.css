@@ -1,0 +1,144 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffe6eb, #fff6f9);
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: white;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+button {
+  background-color: #ff9eb5;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #ff7f9c;
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #ff6f91;
+}
+
+p {
+  color: #555;
+}
+/* --- CALENDAR STYLING FIXES & THEMING --- */
+
+/* --- CALENDAR FIXED STYLING --- */
+.react-calendar {
+  width: 360px;
+  max-width: 100%;
+  background: #ffffff;
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  margin: 0 auto;
+  padding: 10px 20px;
+}
+
+.react-calendar__navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.react-calendar__navigation button {
+  color: #ff6f91;
+  font-weight: 600;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.react-calendar__navigation button:hover {
+  color: #ff3f6c;
+}
+
+.react-calendar__month-view__weekdays__weekday {
+  color: #555;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.react-calendar__tile {
+  height: 45px;
+  text-align: center;
+  padding: 8px;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+  color: #333;
+  background: transparent;
+}
+
+.react-calendar__tile:enabled:hover {
+  background: #ffe6ee;
+  color: #ff6f91;
+  transform: scale(1.05);
+}
+
+/* Weekend styling */
+.react-calendar__month-view__days__day--weekend {
+  color: #e45858;
+}
+
+/* Logged period days */
+.logged-day {
+  background: #ff6f91 !important;
+  color: white !important;
+  font-weight: bold;
+}
+
+/* Predicted next period days */
+.next-day {
+  background: #baf7d0 !important;
+  color: #333 !important;
+  font-weight: bold;
+}
+
+/* Today highlight */
+.today {
+  border: 2px solid #ffb6c1 !important;
+  border-radius: 10px;
+  font-weight: bold;
+}
+button[type='button']:hover {
+  transform: scale(1.1);
+  background-color: #fff0f5;
+}
+.fertile-day {
+  background: #b5e7c5 !important; /* soft pastel green */
+  color: #333 !important;
+  font-weight: 600;
+  border-radius: 10px;
+}
